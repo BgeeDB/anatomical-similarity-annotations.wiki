@@ -29,8 +29,8 @@ The format of this annotation file is inspired from the [GO annotation file form
 <tr><td>8</td><td><a href='#line-type-column-8'>line type</a></td><td>required</td><td>1</td><td>RAW</td><td>possible values are only `RAW` and `SUMMARY`</td></tr>
 <tr><td>9</td><td><a href='#eco-id-column-9'>ECO ID</a></td><td>special</td><td>0 or 1</td><td>ECO:0000067</td><td>required for `RAW` line type, empty for `SUMMARY` line type</td></tr>
 <tr><td>10</td><td><a href='#eco-name-column-10'>ECO name</a></td><td>optional</td><td>0 or 1</td><td>developmental similarity evidence</td><td></td></tr>
-<tr><td>11</td><td><a href='#conf-id-column-11'>CONF ID</a></td><td>required</td><td>1</td><td>CONF:0000003</td><td></td></tr>
-<tr><td>12</td><td><a href='#conf-name-column-12'>CONF name</a></td><td>optional</td><td>0 or 1</td><td>high confidence assertion from single evidence</td><td></td></tr>
+<tr><td>11</td><td><a href='#cio-id-column-11'>CIO ID</a></td><td>required</td><td>1</td><td>CIO:0000003</td><td></td></tr>
+<tr><td>12</td><td><a href='#cio-name-column-12'>CIO name</a></td><td>optional</td><td>0 or 1</td><td>high confidence assertion from single evidence</td><td></td></tr>
 <tr><td>13</td><td><a href='#reference-id-column-13'>reference ID</a></td><td>special</td><td>0 or 1</td><td>ISBN:978-0030223693</td><td>required for `RAW` line type, empty for `SUMMARY` line type</td></tr>
 <tr><td>14</td><td><a href='#reference-title-column-14'>reference title</a></td><td>special</td><td>0 or 1</td><td>Liem KF, Bemis WE, Walker WF, Grande L, Functional Anatomy of the Vertebrates: An Evolutionary Perspective (2001) p.429</td><td>required for `RAW` line type, empty for `SUMMARY` line type</td></tr>
 <tr><td>15</td><td><a href='#supporting-text-column-15'>supporting text</a></td><td>special</td><td>0 or 1</td><td>...The eye initially develops as a single median evagination of the diencephalon...</td><td>required for `RAW` line type, empty for `SUMMARY` line type</td></tr>
@@ -128,7 +128,7 @@ Two values are possible for this column: `RAW`, and `SUMMARY`.
 
 If the value is `RAW`, it means that the line corresponds to one single annotation, based on one single evidence, which corresponds to the [GO guidelines](http://www.geneontology.org/GO.evidence.shtml) to capture sources of annotations. Such lines thus correspond to "standard" annotations.
 
-If the value is `SUMMARY`, it means that the line corresponds to an automatically generated grouping of several `RAW` annotations, targeting the same `HOM ID` (column 1), `entity` (column 3), `taxon` (column 6). The aim is to provide a global confidence code based on multiple evidences, see `CONF ID` (column 11) for more details. You can discard these `SUMMARY` annotations if you wish.
+If the value is `SUMMARY`, it means that the line corresponds to an automatically generated grouping of several `RAW` annotations, targeting the same `HOM ID` (column 1), `entity` (column 3), `taxon` (column 6). The aim is to provide a global confidence code based on multiple evidences, see `CIO ID` (column 11) for more details. You can discard these `SUMMARY` annotations if you wish.
 
 Required field. Cardinality 1.
 
@@ -142,16 +142,16 @@ Name of `ECO ID`, defined in column 9.
 
 Optional field, cardinality 0 or 1. If `line type` (column 8) is equal to `SUMMARY`, this field is not provided, see column 9 description for more details.
 
-### CONF ID (column 11)
+### CIO ID (column 11)
 Unique identifier from the experimental [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo). This experimental ontology is an attempt to provide a mean to capture information about the confidence in an assertion. See [project home](https://github.com/BgeeDB/confidence-information-ontology) for more details.
 
-If the value of `line type` (column 8) is `RAW`, then this confidence code can only belong to the "confidence from single evidence" branch. Possible values are then `CONF:0000003` ("high confidence assertion from single evidence"), `CONF:0000004` ("medium confidence assertion from single evidence"), and `CONF:0000005` ("low confidence assertion from single evidence").
+If the value of `line type` (column 8) is `RAW`, then this confidence code can only belong to the "confidence from single evidence" branch. Possible values are then `CIO:0000003` ("high confidence from single evidence"), `CIO:0000004` ("medium confidence from single evidence"), and `CIO:0000005` ("low confidence from single evidence").
 
 If the value of `line type` (column 8) is `SUMMARY`, then this confidence code can only belong to the "confidence from multiple evidences" branch, as the aim of such lines are to summarize several individual annotations, based on a single evidence.
 For the `SUMMARY` lines, this confidence code is assigned automatically, using the "single evidence" confidences provided by curators, and using the evidence code ontology to try to determine whether the evidences used are of a same experimental type, or of different experimental types (which provides a stronger support for the assertion, see the [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo) for more details).
 
-### CONF name (column 12)
-Name of `CONF ID`, defined in column 11. 
+### CIO name (column 12)
+Name of `CIO ID`, defined in column 11. 
 
 Optional field, cardinality 0 or 1.
 
