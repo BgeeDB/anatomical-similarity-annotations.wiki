@@ -133,7 +133,7 @@ If the value is `SUMMARY`, it means that the line corresponds to an automaticall
 Required field. Cardinality 1.
 
 ### ECO ID (column 9)
-Unique identifier from the [evidence code ontology](https://code.google.com/p/evidenceontology/), capturing how the annotation is supported. See the [GO evidence code guide](http://www.geneontology.org/GO.evidence.shtml) for more information.
+Unique identifier from the [Evidence Ontology](https://code.google.com/p/evidenceontology/), capturing how the annotation is supported. See the [GO evidence code guide](http://www.geneontology.org/GO.evidence.shtml) for more information.
 
 If `line type` (column 8) is equal to `RAW`, this field is required, cardinality 1. If `line type` is equal to `SUMMARY`, this field is not provided, cardinality 0 (as the aim of such lines are to summarize several evidences, that can be retrieved from the individual `RAW` annotations).
 
@@ -148,7 +148,7 @@ Unique identifier from the experimental [confidence information ontology](https:
 If the value of `line type` (column 8) is `RAW`, then this confidence code can only belong to the "confidence from single evidence" branch. Possible values are then `CIO:0000003` ("high confidence from single evidence"), `CIO:0000004` ("medium confidence from single evidence"), and `CIO:0000005` ("low confidence from single evidence").
 
 If the value of `line type` (column 8) is `SUMMARY`, then this confidence code can only belong to the "confidence from multiple evidences" branch, as the aim of such lines are to summarize several individual annotations, based on a single evidence.
-For the `SUMMARY` lines, this confidence code is assigned automatically, using the "single evidence" confidences provided by curators, and using the evidence code ontology to try to determine whether the evidences used are of a same experimental type, or of different experimental types (which provides a stronger support for the assertion, see the [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo) for more details).
+For the `SUMMARY` lines, this confidence code is assigned automatically, using the "single evidence" confidences provided by curators, and using the Evidence Ontology to try to determine whether the evidences used are of a same experimental type, or of different experimental types (which provides a stronger support for the assertion, see the [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo) for more details).
 
 ### CIO name (column 12)
 Name of `CIO ID`, defined in column 11. 
