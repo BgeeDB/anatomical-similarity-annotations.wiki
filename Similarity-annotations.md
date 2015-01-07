@@ -1,5 +1,3 @@
-# Similarity annotations
-
 The [similarity annotation file](https://raw.githubusercontent.com/BgeeDB/anatomical-similarity-annotations/master/release/similarity.tsv) is used to define evolutionary relations between anatomical entities described in the [Uberon ontology](http://uberon.org).
 
 The annotations are currently focused toward the concept of **historical homology**, meaning that they try to capture which structures are believed to derive from a common ancestral structure.
