@@ -4,11 +4,11 @@ The annotations are currently focused toward the concept of **historical homolog
 
 This annotation file could cover any transitive similarity relations (such as, "functional equivalence"), but currently covers only the concept of historical homology (a homology that is defined by common descent).
 
-** Table of contents **
-<a href='#annotation-file-fields'>Annotation file fields</a>
-<a href='#definitions-and-requirements-for-field-contents'>Definitions and requirements for field contents</a>
-<a href='#relation-between-developmental-structures'>Relation between developmental structures</a>
-<a href='#status-of-integration-in-bgee'>Status of integration in Bgee</a>
+**Table of contents**
+* <a href='#annotation-file-fields'>Annotation file fields</a>
+* <a href='#definitions-and-requirements-for-field-contents'>Definitions and requirements for field contents</a>
+* <a href='#relation-between-developmental-structures'>Relation between developmental structures</a>
+* <a href='#status-of-integration-in-bgee'>Status of integration in Bgee</a>
 
 
 ## Annotation file fields
@@ -43,7 +43,7 @@ The format of this annotation file is inspired from the [GO annotation file form
 ## Definitions and requirements for field contents
 
 ### HOM ID (column 1)
-Unique identifier of the similarity concept targeting the `entity` (column 3), in the provided `taxon` (column 6). The relations come from the [ontology of homology and related concepts](http://svn.code.sf.net/p/bgee/code/trunk/release/ontologies/homology_ontology.obo) (see also the [related publication in *Trends Genet*](http://linkinghub.elsevier.com/retrieve/pii/S0168-9525(10)00002-8))
+Unique identifier of the similarity concept targeting the `entity` (column 3), in the provided `taxon` (column 6). The relations come from the [ontology of homology and related concepts](https://raw.githubusercontent.com/BgeeDB/homology-ontology/master/src/ontology/hom.obo) (see also the [related publication in *Trends Genet*](http://linkinghub.elsevier.com/retrieve/pii/S0168-9525(10)00002-8), and the [project home](https://github.com/BgeeDB/homology-ontology))
 
 See columns 3 and 6 for more details. Required field, cardinality 1.
 
@@ -143,12 +143,12 @@ Name of `ECO ID`, defined in column 9.
 Optional field, cardinality 0 or 1. If `line type` (column 8) is equal to `SUMMARY`, this field is not provided, see column 9 description for more details.
 
 ### CONF ID (column 11)
-Unique identifier from the experimental [confidence information ontology](http://svn.code.sf.net/p/bgee/code/trunk/release/ontologies/conf_information.obo). This experimental ontology is an attempt to provide a mean to capture information about the confidence in an assertion. A [first draft](http://wiki.isb-sib.ch/biocuration/Confidence_information_draft) was developed following a workshop held during the Biocuration2012 meeting, that was then modified by the Bgee team.
+Unique identifier from the experimental [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo). This experimental ontology is an attempt to provide a mean to capture information about the confidence in an assertion. See [project home](https://github.com/BgeeDB/confidence-information-ontology) for more details.
 
 If the value of `line type` (column 8) is `RAW`, then this confidence code can only belong to the "confidence from single evidence" branch. Possible values are then `CONF:0000003` ("high confidence assertion from single evidence"), `CONF:0000004` ("medium confidence assertion from single evidence"), and `CONF:0000005` ("low confidence assertion from single evidence").
 
 If the value of `line type` (column 8) is `SUMMARY`, then this confidence code can only belong to the "confidence from multiple evidences" branch, as the aim of such lines are to summarize several individual annotations, based on a single evidence.
-For the `SUMMARY` lines, this confidence code is assigned automatically, using the "single evidence" confidences provided by curators, and using the evidence code ontology to try to determine whether the evidences used are of a same experimental type, or of different experimental types (which provides a stronger support for the assertion, see the [confidence information ontology](http://svn.code.sf.net/p/bgee/code/trunk/release/ontologies/conf_information.obo) for more details).
+For the `SUMMARY` lines, this confidence code is assigned automatically, using the "single evidence" confidences provided by curators, and using the evidence code ontology to try to determine whether the evidences used are of a same experimental type, or of different experimental types (which provides a stronger support for the assertion, see the [confidence information ontology](https://github.com/BgeeDB/confidence-information-ontology/blob/master/src/ontology/confidence_information_ontology.obo) for more details).
 
 ### CONF name (column 12)
 Name of `CONF ID`, defined in column 11. 
