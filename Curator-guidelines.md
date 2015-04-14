@@ -10,8 +10,6 @@ Different use cases of NOT annotations:
 
 In case of NOT annotations for independent evolution: always try to capture all taxa where the structure independently evolved (see issue #5)
 
-           
-
 
 ***
 Example case of independent evolution:
@@ -33,5 +31,25 @@ Annotation for interventricular septum (UBERON:0002094):
 
 
 ***
+## Multiple-entities annotation
+
+When more than a structure is annotated for homology,
+
+for example
+
+UBERON:1500000|UBERON:0007174	scapular blade|medial border of scapula	
+
+for homology on 32524 Amniota
+
+we annotate also each single entity (usually by ECO:0000355 phylogenetic distribution evidence)
+
+UBERON:1500000	scapular blade --> Aves
+
+UBERON:0007174	medial border of scapula --> Mammalia
+
+BUT if the single-entity has the same taxon level than the multiple-entities annotation, we do not provide single-entity annotation (ex. lung|swim bladder on Gnathostomata, no single annotation on lung, as the primitive lung is from Gnathostomata too)
+
+           
+
 
 
