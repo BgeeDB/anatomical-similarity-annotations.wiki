@@ -1,0 +1,25 @@
+Here a list of papers to annotate by capturing similarity information:
+
+www.pnas.org/content/early/2016/02/29/1522434113.full
+[MRR 02-03-2016 : "Fuxianhuiid ventral nerve cord and early nervous system evolution in Panarthropoda]]
+
+http://rstb.royalsocietypublishing.org/content/370/1684.toc
+[MRR 10-11-2015 : "à mettre de coté pour l’annotation future de systèmes nerveux d’animaux divers"]
+
+http://www.sciencemag.org/news/2015/10/penis-only-evolved-once-suggests-study-reptile-embryos AND 
+http://rsbl.royalsocietypublishing.org/content/11/10/20150694
+[MRR 28-10-2015 : "homology of Amniote penises"]
+
+http://www.nature.com/articles/srep11487
+[MRR 26-06-2015 : "Molecular and neuronal homology between the olfactory systems of zebrafish and mouse"]
+
+http://www.nature.com/nature/journal/v523/n7558/full/nature14573.html
+[MRR 25-06-205 : "homology of mouthparts"]
+
+http://www.reptilian-transcriptomes.org/reptilian-transcriptomes/brain_data_download.html AND
+http://www.ncbi.nlm.nih.gov/pubmed/25963196
+[MRR 20-05-2015 - with expresssion data files]
+
+http://www.nature.com/nature/supplements/insights/origin_of_vertebrates/index.html
+[MRR 29-04-2015 : "Nature Insight: Origin of vertebrates]
+
