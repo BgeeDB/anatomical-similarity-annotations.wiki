@@ -1,4 +1,4 @@
-Here a list of papers to annotate by capturing similarity information:
+Here a list of papers to capture new homology information not yet annotated in similarity.tsv :
 
 www.pnas.org/content/early/2016/02/29/1522434113.full
 [MRR 02-03-2016 : "Fuxianhuiid ventral nerve cord and early nervous system evolution in Panarthropoda]]
