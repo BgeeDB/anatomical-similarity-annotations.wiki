@@ -14,7 +14,9 @@ http://www.nature.com/articles/srep11487
 [MRR 26-06-2015 : "Molecular and neuronal homology between the olfactory systems of zebrafish and mouse"]
 
 http://www.nature.com/nature/journal/v523/n7558/full/nature14573.html
-[MRR 25-06-205 : "homology of mouthparts"]
+[MRR 25-06-2015 : "homology of mouthparts"]
+
+http://www.ncbi.nlm.nih.gov/pubmed/26966045 [JR 14-03-2016]
 
 http://www.reptilian-transcriptomes.org/reptilian-transcriptomes/brain_data_download.html AND
 http://www.ncbi.nlm.nih.gov/pubmed/25963196
