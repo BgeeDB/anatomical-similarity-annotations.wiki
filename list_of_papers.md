@@ -14,8 +14,10 @@ http://rsbl.royalsocietypublishing.org/content/11/10/20150694
 
 --> ANN, done May 2, 2016
 
-http://www.nature.com/articles/srep11487
-[MRR 26-06-2015 : "Molecular and neuronal homology between the olfactory systems of zebrafish and mouse"]
+<strike>http://www.nature.com/articles/srep11487
+[MRR 26-06-2015 : "Molecular and neuronal homology between the olfactory systems of zebrafish and mouse"]</strike>
+
+--> ANN, done May 2, 2016
 
 http://www.nature.com/nature/journal/v523/n7558/full/nature14573.html
 [MRR 25-06-2015 : "homology of mouthparts"]
