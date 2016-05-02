@@ -22,6 +22,9 @@ http://rsbl.royalsocietypublishing.org/content/11/10/20150694
 http://www.nature.com/nature/journal/v523/n7558/full/nature14573.html
 [MRR 25-06-2015 : "homology of mouthparts"]
 
+http://www.ncbi.nlm.nih.gov/pubmed/25829018 
+also for invertebrate jaws and pharyngeal teeth
+
 http://www.ncbi.nlm.nih.gov/pubmed/26966045 [JR 14-03-2016]
 
 http://www.reptilian-transcriptomes.org/reptilian-transcriptomes/brain_data_download.html AND
