@@ -1,7 +1,9 @@
 Here a list of papers to capture new homology information not yet annotated in similarity.tsv :
 
-www.pnas.org/content/early/2016/02/29/1522434113.full
-[MRR 02-03-2016 : "Fuxianhuiid ventral nerve cord and early nervous system evolution in Panarthropoda]]
+<strike>www.pnas.org/content/early/2016/02/29/1522434113.full
+[MRR 02-03-2016 : "Fuxianhuiid ventral nerve cord and early nervous system evolution in Panarthropoda]]</strike>
+
+--> ANN, done May 2, 2016
 
 http://rstb.royalsocietypublishing.org/content/370/1684.toc
 [MRR 10-11-2015 : "à mettre de coté pour l’annotation future de systèmes nerveux d’animaux divers"]
