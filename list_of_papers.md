@@ -8,9 +8,11 @@ Here a list of papers to capture new homology information not yet annotated in s
 http://rstb.royalsocietypublishing.org/content/370/1684.toc
 [MRR 10-11-2015 : "à mettre de coté pour l’annotation future de systèmes nerveux d’animaux divers"]
 
-http://www.sciencemag.org/news/2015/10/penis-only-evolved-once-suggests-study-reptile-embryos AND 
+<strike>http://www.sciencemag.org/news/2015/10/penis-only-evolved-once-suggests-study-reptile-embryos AND 
 http://rsbl.royalsocietypublishing.org/content/11/10/20150694
-[MRR 28-10-2015 : "homology of Amniote penises"]
+[MRR 28-10-2015 : "homology of Amniote penises"]</strike>
+
+--> ANN, done May 2, 2016
 
 http://www.nature.com/articles/srep11487
 [MRR 26-06-2015 : "Molecular and neuronal homology between the olfactory systems of zebrafish and mouse"]
