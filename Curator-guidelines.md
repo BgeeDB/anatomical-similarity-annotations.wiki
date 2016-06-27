@@ -49,7 +49,22 @@ UBERON:0007174	medial border of scapula --> Mammalia
 
 BUT if the single-entity has the same taxon level than the multiple-entities annotation, we do not provide single-entity annotation (ex. lung|swim bladder on Gnathostomata, no single annotation on lung, as the primitive lung is from Gnathostomata too)
 
-           
+***
+
+### Choose the correct class
+
+(adapted from C.Mungall, see
+https://github.com/BgeeDB/anatomical-similarity-annotations/issues/9)
+
+It is sometimes difficult to choose the correct class to report an annotation when we have a loose concept represented by multiple more formally defined classes. For example, if the osculum is homologous to the mouth, what is the mouth exactly?
+
+which of these?
+
+    UBERON:0000165 ! mouth
+    UBERON:0000166 ! oral opening
+    UBERON:0000167 ! oral cavity
+
+We can postulate that for gene expression curation we never want to choose a space. Genes are always initially expressed in a cell, which may be located in a space, but not part of it. We can then just ditch all subclasses for space for all our curation.
 
 
 
