@@ -34,3 +34,7 @@ http://www.ncbi.nlm.nih.gov/pubmed/25963196
 http://www.nature.com/nature/supplements/insights/origin_of_vertebrates/index.html
 [MRR 29-04-2015 : "Nature Insight: Origin of vertebrates]
 
+<strike>http://www.nature.com/nature/journal/vaop/ncurrent/full/nature19322.html
+[MRR 22-08-2016 : "Digits and fin rays share common developmental histories"]</strike>
+
+--> ANN, done August 29, 2016
