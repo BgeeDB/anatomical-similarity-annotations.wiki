@@ -34,21 +34,30 @@ http://www.ncbi.nlm.nih.gov/pubmed/25963196
 http://www.nature.com/nature/supplements/insights/origin_of_vertebrates/index.html
 [MRR 29-04-2015 : "Nature Insight: Origin of vertebrates" : 4 reviews in contents]
 
-1.- Scenarios for the making of vertebrates
+1.- <strike>Scenarios for the making of vertebrates</strike>
 
-http://www.ncbi.nlm.nih.gov/pubmed/25903626
+<strike>http://www.ncbi.nlm.nih.gov/pubmed/25903626</strike>
 
-<strike>annotation of primary nerve cord</strike>
+* <strike>annotation of primary nerve cord</strike>
 
 --> ANN, done April 30, 2015
 
-<strike>annotation of stomochord</strike>
+* <strike>annotation of stomochord</strike>
 
 --> ANN, done August 29, 2016
 
 2.- A new heart for a new head in vertebrate cardiopharyngeal evolution
 
 http://www.nature.com/nature/journal/v520/n7548/full/nature14435.html
+
+* <strike>annotation of cranial placodes (adenohypophyseal, olfactory and otic)</strike>
+
+* Uberon new term request: Cardiopharyngeal field
+
+https://github.com/obophenotype/uberon/issues/1263
+
+--> ANN, done September 05, 2016
+
 
 <strike>http://www.nature.com/nature/journal/vaop/ncurrent/full/nature19322.html
 [MRR 22-08-2016 : "Digits and fin rays share common developmental histories"]</strike>
