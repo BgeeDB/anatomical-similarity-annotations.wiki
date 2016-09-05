@@ -32,7 +32,7 @@ http://www.ncbi.nlm.nih.gov/pubmed/25963196
 [MRR 20-05-2015 - with expresssion data files]
 
 http://www.nature.com/nature/supplements/insights/origin_of_vertebrates/index.html
-[MRR 29-04-2015 : "Nature Insight: Origin of vertebrates" : 4 reviews in contents]
+[MRR 29-04-2015 : "Nature Insight: Origin of vertebrates" : 6 reviews in contents]
 
 1.- <strike>Scenarios for the making of vertebrates</strike>
 
@@ -68,6 +68,21 @@ https://github.com/obophenotype/uberon/issues/1265
 
 --> ANN, done September 05, 2016
 
+3.- Facts and fancies about early fossil chordates and vertebrates
+
+http://www.nature.com/nature/journal/v520/n7548/full/nature14437.html
+
+4.- The deuterostome context of chordate origins
+
+http://www.nature.com/nature/journal/v520/n7548/full/nature14434.html
+
+5.- Evolution of vertebrates as viewed from the crest
+
+http://www.nature.com/nature/journal/v520/n7548/full/nature14436.html
+
+6.- The origin and early phylogenetic history of jawed vertebrates
+
+http://www.nature.com/nature/journal/v520/n7548/full/nature14438.html
 
 <strike>http://www.nature.com/nature/journal/vaop/ncurrent/full/nature19322.html
 [MRR 22-08-2016 : "Digits and fin rays share common developmental histories"]</strike>
