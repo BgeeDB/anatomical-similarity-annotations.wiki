@@ -54,7 +54,17 @@ http://www.nature.com/nature/journal/v520/n7548/full/nature14435.html
 
 * Uberon new term request: Cardiopharyngeal field
 
+* This evolutionary scenario implies that the amphioxus orovelar muscles and urochordate oral siphon muscles may be homologous to the cyclostome orovelar muscles and gnathostome mandibular muscles, which could potentially explain why these muscles are derived from the CPF only in vertebrates.
+
+--> currently annotated via UBERON:0011648 jaw muscle, non-traceable author statement, on Chordata
+
+
 https://github.com/obophenotype/uberon/issues/1263
+
+https://github.com/obophenotype/uberon/issues/1264
+
+https://github.com/obophenotype/uberon/issues/1265
+
 
 --> ANN, done September 05, 2016
 
