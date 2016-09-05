@@ -31,6 +31,10 @@ http://www.reptilian-transcriptomes.org/reptilian-transcriptomes/brain_data_down
 http://www.ncbi.nlm.nih.gov/pubmed/25963196
 [MRR 20-05-2015 - with expresssion data files]
 
+* new term request:  skin (or cutaneous) appendage placode
+
+            https://github.com/obophenotype/uberon/issues/1266
+
 http://www.nature.com/nature/supplements/insights/origin_of_vertebrates/index.html
 [MRR 29-04-2015 : "Nature Insight: Origin of vertebrates" : 6 reviews in contents]
 
@@ -59,11 +63,11 @@ http://www.nature.com/nature/journal/v520/n7548/full/nature14435.html
 --> currently annotated via UBERON:0011648 jaw muscle, non-traceable author statement, on Chordata
 
 
-https://github.com/obophenotype/uberon/issues/1263
+    https://github.com/obophenotype/uberon/issues/1263
 
-https://github.com/obophenotype/uberon/issues/1264
+    https://github.com/obophenotype/uberon/issues/1264
 
-https://github.com/obophenotype/uberon/issues/1265
+    https://github.com/obophenotype/uberon/issues/1265
 
 
 --> ANN, done September 05, 2016
