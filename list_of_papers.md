@@ -3,6 +3,11 @@ Here a list of papers to capture new homology information not yet annotated in s
 
 The Origin of Vertebrate Gills http://www.cell.com/current-biology/fulltext/S0960-9822(17)30023-4
 
+Current Biology
+Available online 9 February 2017
+In Press, Corrected Proof — Note to users
+
+
 [marcrr by slack, February 10 2017]
 
 <strike>www.pnas.org/content/early/2016/02/29/1522434113.full
