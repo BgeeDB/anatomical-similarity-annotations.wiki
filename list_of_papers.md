@@ -1,5 +1,10 @@
 Here a list of papers to capture new homology information not yet annotated in similarity.tsv :
 
+
+The Origin of Vertebrate Gills http://www.cell.com/current-biology/fulltext/S0960-9822(17)30023-4
+
+[marcrr by slack, February 10 2017]
+
 <strike>www.pnas.org/content/early/2016/02/29/1522434113.full
 [MRR 02-03-2016 : "Fuxianhuiid ventral nerve cord and early nervous system evolution in Panarthropoda]]</strike>
 
