@@ -7,7 +7,7 @@ Available online 9 February 2017
 In Press, Corrected Proof — Note to users
 [marcrr by slack, February 10 2017]</strike>
 
---> ANN, done February 13, but as pull request to be pushed by FBB
+--> ANN, done February 13, 2017, but as pull request to be pushed by FBB
 
 https://github.com/BgeeDB/anatomical-similarity-annotations/pull/23
 
